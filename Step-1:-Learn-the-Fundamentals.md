@@ -1,6 +1,4 @@
-# 🚀 Data Analyst Roadmap
-
-## Step 1: Learn the Fundamentals
+# Step 1: Learn the Fundamentals
 
 ### 1.1 📊 Understanding Data Analytics
 
