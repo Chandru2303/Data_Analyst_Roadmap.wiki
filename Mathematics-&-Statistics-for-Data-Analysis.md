@@ -1,6 +1,4 @@
-# 📌 1.2 Mathematics & Statistics for Data Analysis
-
-## 🔹 1.2.1 Basic Algebra & Probability
+# 🔹 1.2.1 Basic Algebra & Probability
 
 ### 📌 Basic Algebra
 
