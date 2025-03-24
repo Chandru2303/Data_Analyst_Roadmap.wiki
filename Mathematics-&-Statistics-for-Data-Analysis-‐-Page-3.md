@@ -1,90 +1,202 @@
-<html>
-<body>
-<!--StartFragment--><h1 data-start="247" data-end="285" class="">🔹 1.2.1 Basic Algebra &amp; Probability</h1>
-<h3 data-start="287" data-end="307" class="">📌 Basic Algebra</h3>
-<p data-start="309" data-end="402" class="">Algebra is essential for handling data transformations, formulas, and equations in analytics.</p>
-<p data-start="404" data-end="448" class=""><strong data-start="404" data-end="448">Key Topics in Algebra for Data Analysis:</strong></p>
-<ul data-start="450" data-end="651">
-<li data-start="450" data-end="505" class="">
-<p data-start="452" data-end="505" class=""><strong data-start="452" data-end="465">Variables</strong>: Represent unknown values (e.g., x, y).</p>
-</li>
-<li data-start="506" data-end="578" class="">
-<p data-start="508" data-end="578" class=""><strong data-start="508" data-end="521">Equations</strong>: Relationships between variables (e.g., <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">y = mx + b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut"></span><span class="mord mathnormal">y</span><span class="mspace"></span><span class="mrel">=</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord mathnormal">m</span><span class="mord mathnormal">x</span><span class="mspace"></span><span class="mbin">+</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord mathnormal">b</span></span></span></span>).</p>
-</li>
-<li data-start="579" data-end="651" class="">
-<p data-start="581" data-end="651" class=""><strong data-start="581" data-end="594">Functions</strong>: Help model business problems (e.g., sales forecasting).</p>
-</li>
-</ul>
-<h4 data-start="653" data-end="669" class="">🔹 Example:</h4>
-<p data-start="670" data-end="726" class="">A company tracks its monthly revenue using the equation:</p>
-<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>Revenue</mtext><mo>=</mo><mn>500</mn><mo>×</mo><mtext>Customers</mtext><mo>+</mo><mn>2000</mn></mrow><annotation encoding="application/x-tex">\text{Revenue} = 500 \times \text{Customers} + 2000</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut"></span><span class="mord text"><span class="mord">Revenue</span></span><span class="mspace"></span><span class="mrel">=</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord">500</span><span class="mspace"></span><span class="mbin">×</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord text"><span class="mord">Customers</span></span><span class="mspace"></span><span class="mbin">+</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord">2000</span></span></span></span></span>
-<p data-start="787" data-end="830" class="">If they have 100 customers, the revenue is:</p>
-<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>Revenue</mtext><mo>=</mo><mn>500</mn><mo stretchy="false">(</mo><mn>100</mn><mo stretchy="false">)</mo><mo>+</mo><mn>2000</mn><mo>=</mo><mn>52</mn><mo separator="true">,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">\text{Revenue} = 500(100) + 2000 = 52,000</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut"></span><span class="mord text"><span class="mord">Revenue</span></span><span class="mspace"></span><span class="mrel">=</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord">500</span><span class="mopen">(</span><span class="mord">100</span><span class="mclose">)</span><span class="mspace"></span><span class="mbin">+</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord">2000</span><span class="mspace"></span><span class="mrel">=</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord">52</span><span class="mpunct">,</span><span class="mspace"></span><span class="mord">000</span></span></span></span></span>
-<hr data-start="881" data-end="884" class="">
-<h3 data-start="886" data-end="910" class="">📌 Basic Probability</h3>
-<p data-start="912" data-end="965" class="">Probability measures how likely an event is to occur.</p>
-<ol data-start="967" data-end="994">
-<li data-start="967" data-end="994" class="">
-<p data-start="970" data-end="994" class=""><strong data-start="970" data-end="994">Probability Formula:</strong></p>
-</li>
-</ol>
-<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mtext>Number&nbsp;of&nbsp;Favorable&nbsp;Outcomes</mtext><mtext>Total&nbsp;Number&nbsp;of&nbsp;Outcomes</mtext></mfrac></mrow><annotation encoding="application/x-tex">P(A) = \frac{\text{Number of Favorable Outcomes}}{\text{Total Number of Outcomes}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut"></span><span class="mord mathnormal">P</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mclose">)</span><span class="mspace"></span><span class="mrel">=</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span><span class="pstrut"></span><span class="mord"><span class="mord text"><span class="mord">Total&nbsp;Number&nbsp;of&nbsp;Outcomes</span></span></span></span><span><span class="pstrut"></span><span class="frac-line"></span></span><span><span class="pstrut"></span><span class="mord"><span class="mord text"><span class="mord">Number&nbsp;of&nbsp;Favorable&nbsp;Outcomes</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>
-<h4 data-start="1086" data-end="1102" class="">🔹 Example:</h4>
-<p data-start="1103" data-end="1161" class="">If you roll a fair die, the probability of rolling a 4 is:</p>
-<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mn>4</mn><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>1</mn><mn>6</mn></mfrac><mo>≈</mo><mn>0.1667</mn><mtext> </mtext><mo stretchy="false">(</mo><mn>16.67</mn><mi mathvariant="normal">%</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P(4) = \frac{1}{6} \approx 0.1667 \, (16.67\%)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut"></span><span class="mord mathnormal">P</span><span class="mopen">(</span><span class="mord">4</span><span class="mclose">)</span><span class="mspace"></span><span class="mrel">=</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span><span class="pstrut"></span><span class="mord"><span class="mord">6</span></span></span><span><span class="pstrut"></span><span class="frac-line"></span></span><span><span class="pstrut"></span><span class="mord"><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace"></span><span class="mrel">≈</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord">0.1667</span><span class="mspace"></span><span class="mopen">(</span><span class="mord">16.67%</span><span class="mclose">)</span></span></span></span></span>
-<ol start="2" data-start="1217" data-end="1320">
-<li data-start="1217" data-end="1320" class="">
-<p data-start="1220" data-end="1320" class=""><strong data-start="1220" data-end="1247">Conditional Probability</strong>:
-The probability of event A occurring given that B has already occurred:</p>
-</li>
-</ol>
-<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>A</mi><mi mathvariant="normal">∣</mi><mi>B</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false">)</mo></mrow><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>B</mi><mo stretchy="false">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">P(A|B) = \frac{P(A \cap B)}{P(B)}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut"></span><span class="mord mathnormal">P</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mord">∣</span><span class="mord mathnormal">B</span><span class="mclose">)</span><span class="mspace"></span><span class="mrel">=</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span><span class="pstrut"></span><span class="mord"><span class="mord mathnormal">P</span><span class="mopen">(</span><span class="mord mathnormal">B</span><span class="mclose">)</span></span></span><span><span class="pstrut"></span><span class="frac-line"></span></span><span><span class="pstrut"></span><span class="mord"><span class="mord mathnormal">P</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mspace"></span><span class="mbin">∩</span><span class="mspace"></span><span class="mord mathnormal">B</span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>
-<h4 data-start="1363" data-end="1379" class="">🔹 Example:</h4>
-<p data-start="1380" data-end="1544" class="">A company finds that 70% of customers buy a product, and 40% of them return for another purchase. The probability that a random customer makes a second purchase is:</p>
-<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>B</mi><mi mathvariant="normal">∣</mi><mi>A</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false">)</mo></mrow><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow></mfrac><mo>=</mo><mfrac><mn>0.40</mn><mn>0.70</mn></mfrac><mo>=</mo><mn>0.57</mn></mrow><annotation encoding="application/x-tex">P(B|A) = \frac{P(A \cap B)}{P(A)} = \frac{0.40}{0.70} = 0.57</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut"></span><span class="mord mathnormal">P</span><span class="mopen">(</span><span class="mord mathnormal">B</span><span class="mord">∣</span><span class="mord mathnormal">A</span><span class="mclose">)</span><span class="mspace"></span><span class="mrel">=</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span><span class="pstrut"></span><span class="mord"><span class="mord mathnormal">P</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mclose">)</span></span></span><span><span class="pstrut"></span><span class="frac-line"></span></span><span><span class="pstrut"></span><span class="mord"><span class="mord mathnormal">P</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mspace"></span><span class="mbin">∩</span><span class="mspace"></span><span class="mord mathnormal">B</span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace"></span><span class="mrel">=</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span><span class="pstrut"></span><span class="mord"><span class="mord">0.70</span></span></span><span><span class="pstrut"></span><span class="frac-line"></span></span><span><span class="pstrut"></span><span class="mord"><span class="mord">0.40</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace"></span><span class="mrel">=</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord">0.57</span></span></span></span></span>
-<p data-start="1614" data-end="1649" class="">So, 57% of buying customers return.</p>
-<ol start="3" data-start="1651" data-end="1715">
-<li data-start="1651" data-end="1715" class="">
-<p data-start="1654" data-end="1715" class=""><strong data-start="1654" data-end="1715">Bayes’ Theorem (Used in Data Science &amp; Machine Learning):</strong></p>
-</li>
-</ol>
-<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>A</mi><mi mathvariant="normal">∣</mi><mi>B</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>B</mi><mi mathvariant="normal">∣</mi><mi>A</mi><mo stretchy="false">)</mo><mi>P</mi><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>B</mi><mo stretchy="false">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">P(A|B) = \frac{P(B|A)P(A)}{P(B)}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut"></span><span class="mord mathnormal">P</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mord">∣</span><span class="mord mathnormal">B</span><span class="mclose">)</span><span class="mspace"></span><span class="mrel">=</span><span class="mspace"></span></span><span class="base"><span class="strut"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span><span class="pstrut"></span><span class="mord"><span class="mord mathnormal">P</span><span class="mopen">(</span><span class="mord mathnormal">B</span><span class="mclose">)</span></span></span><span><span class="pstrut"></span><span class="frac-line"></span></span><span><span class="pstrut"></span><span class="mord"><span class="mord mathnormal">P</span><span class="mopen">(</span><span class="mord mathnormal">B</span><span class="mord">∣</span><span class="mord mathnormal">A</span><span class="mclose">)</span><span class="mord mathnormal">P</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>
-<hr data-start="1757" data-end="1760" class="">
-<h2 data-start="1762" data-end="1796" class="">🔹 1.2.2 Descriptive Statistics</h2>
-<p data-start="1798" data-end="1870" class="">Descriptive statistics summarize and describe key features of a dataset.</p>
-<h3 data-start="1872" data-end="1928" class="">📌 Measures of Central Tendency (Mean, Median, Mode)</h3>
-<div class="overflow-x-auto contain-inline-size">
-Measure | Definition | Formula
--- | -- | --
-Mean (Average) | Sum of values divided by count | xˉ=∑xin\bar{x} = \frac{\sum x_i}{n}xˉ=n∑xi​​
-Median | Middle value in sorted data | If nnn is odd, median = middle value. If nnn is even, median = average of two middle values
-Mode | Most frequently occurring value | N/A
+# 🔹 1.2.1 Basic Algebra & Probability
 
-</div>
-<h3 data-start="5785" data-end="5841" class="">📌 Causation (One Variable Directly Affects Another)</h3>
-<p data-start="5843" data-end="5916" class="">Just because two things are correlated doesn't mean one causes the other.</p>
-<h4 data-start="5918" data-end="5934" class="">🔹 Example:</h4>
-<p data-start="5935" data-end="6068" class="">Ice cream sales &amp; shark attacks are positively correlated.<br data-start="5993" data-end="5996">
-But ice cream doesn’t cause shark attacks—hot weather is the real cause!</p>
-<hr data-start="6070" data-end="6073" class="">
-<h2 data-start="6075" data-end="6088" class="">🚀 Summary</h2>
-<ul data-start="6090" data-end="6435">
-<li data-start="6090" data-end="6158" class="">
-<p data-start="6092" data-end="6158" class="">✅ <strong data-start="6094" data-end="6125">Basic Algebra &amp; Probability</strong> – Understand functions &amp; chance.</p>
-</li>
-<li data-start="6159" data-end="6235" class="">
-<p data-start="6161" data-end="6235" class="">✅ <strong data-start="6163" data-end="6189">Descriptive Statistics</strong> – Mean, Median, Variance, Standard Deviation.</p>
-</li>
-<li data-start="6236" data-end="6311" class="">
-<p data-start="6238" data-end="6311" class="">✅ <strong data-start="6240" data-end="6266">Inferential Statistics</strong> – Hypothesis testing &amp; confidence intervals.</p>
-</li>
-<li data-start="6312" data-end="6374" class="">
-<p data-start="6314" data-end="6374" class="">✅ <strong data-start="6316" data-end="6338">Data Distributions</strong> – Recognizing normal distributions.</p>
-</li>
-<li data-start="6375" data-end="6435" class="">
-<p data-start="6377" data-end="6435" class="">✅ <strong data-start="6379" data-end="6408">Correlation vs. Causation</strong> – Avoid false conclusions.</p>
-</li>
-</ul>
-<!--EndFragment-->
-</body>
-</html>
+### 📌 Basic Algebra
+
+Algebra is essential for handling data transformations, formulas, and equations in analytics.
+
+**Key Topics in Algebra for Data Analysis:**
+
+- **Variables**: Represent unknown values (e.g., x, y).
+- **Equations**: Relationships between variables (e.g., y = mx + b).
+- **Functions**: Help model business problems (e.g., sales forecasting).
+
+#### 🔹 Example:
+A company tracks its monthly revenue using the equation:
+
+\[
+\text{Revenue} = 500 \times \text{Customers} + 2000
+\]
+
+If they have 100 customers, the revenue is:
+
+\[
+\text{Revenue} = 500(100) + 2000 = 52,000
+\]
+
+---
+
+### 📌 Basic Probability
+
+Probability measures how likely an event is to occur.
+
+1. **Probability Formula:**
+\[
+P(A) = \frac{\text{Number of Favorable Outcomes}}{\text{Total Number of Outcomes}}
+\]
+
+#### 🔹 Example:
+If you roll a fair die, the probability of rolling a 4 is:
+
+\[
+P(4) = \frac{1}{6} \approx 0.1667 \, (16.67\%)
+\]
+
+2. **Conditional Probability**:
+The probability of event A occurring given that B has already occurred:
+
+\[
+P(A|B) = \frac{P(A \cap B)}{P(B)}
+\]
+
+#### 🔹 Example:
+A company finds that 70% of customers buy a product, and 40% of them return for another purchase. The probability that a random customer makes a second purchase is:
+
+\[
+P(B|A) = \frac{P(A \cap B)}{P(A)} = \frac{0.40}{0.70} = 0.57
+\]
+
+So, 57% of buying customers return.
+
+3. **Bayes’ Theorem (Used in Data Science & Machine Learning):**
+
+\[
+P(A|B) = \frac{P(B|A)P(A)}{P(B)}
+\]
+
+---
+
+## 🔹 1.2.2 Descriptive Statistics
+
+Descriptive statistics summarize and describe key features of a dataset.
+
+### 📌 Measures of Central Tendency (Mean, Median, Mode)
+
+| Measure           | Definition                                     | Formula                                        |
+| ----------------- | ---------------------------------------------- | ---------------------------------------------- |
+| **Mean (Average)**| Sum of values divided by count                 | \(\bar{x} = \frac{\sum x_i}{n}\)               |
+| **Median**        | Middle value in sorted data                    | If n is odd, median = middle value. If n is even, median = average of two middle values |
+| **Mode**          | Most frequently occurring value                | N/A                                            |
+
+#### 🔹 Example:
+Dataset: 5, 8, 12, 12, 15, 18, 20
+
+- **Mean**: \(\frac{5+8+12+12+15+18+20}{7} = 12.85\)
+- **Median**: 12
+- **Mode**: 12
+
+---
+
+### 📌 Measures of Dispersion (Variance & Standard Deviation)
+
+Dispersion shows how spread out the data is.
+
+| Measure               | Definition                    | Formula                                  |
+| --------------------- | ----------------------------- | ---------------------------------------- |
+| **Variance (\(\sigma^2\))**   | Measures data spread            | \(\sigma^2 = \frac{\sum (x_i - \bar{x})^2}{n}\) |
+| **Standard Deviation (\(\sigma\))** | Square root of variance         | \(\sigma = \sqrt{\sigma^2}\)             |
+
+#### 🔹 Example:
+Dataset: 5, 8, 12, 12, 15, 18, 20
+
+- **Mean** = 12.85
+- **Variance**:
+\[
+\sigma^2 = \frac{(5 - 12.85)^2 + (8 - 12.85)^2 + \ldots + (20 - 12.85)^2}{7} \approx 30.7
+\]
+- **Standard Deviation**: 
+\[
+\sigma = \sqrt{30.7} \approx 5.54
+\]
+So, most values are within 5.54 units from the mean.
+
+---
+
+## 🔹 1.2.3 Inferential Statistics
+
+Inferential statistics make predictions based on samples.
+
+### 📌 Hypothesis Testing (A/B Testing)
+
+Used to test business decisions and determine statistical significance.
+
+- **Null Hypothesis (\(H_0\))**: No effect or difference.
+- **Alternative Hypothesis (\(H_a\))**: There is an effect or difference.
+- **p-value**: Measures probability of results occurring by chance.
+
+If p-value < 0.05, reject \(H_0\) (statistically significant).  
+If p-value > 0.05, fail to reject \(H_0\) (not significant).
+
+#### 🔹 Example:
+An e-commerce company tests a new checkout page.
+
+- \(H_0\): New page does not increase sales.
+- \(H_a\): New page increases sales.
+
+Result: p-value = 0.03 → Reject \(H_0\), the new design works! ✅
+
+---
+
+## 🔹 1.2.4 Data Distributions & Normality
+
+Understanding data distribution helps in making better decisions.
+
+### 📌 Normal Distribution (Bell Curve)
+
+Most real-world data follows a normal distribution (e.g., height, IQ).
+
+**Properties:**
+- Mean = Median = Mode
+- 68% of data within 1 standard deviation (\(\sigma\))
+- 95% of data within 2\sigma
+- 99.7% of data within 3\sigma
+
+#### 🔹 Example:
+If average test scores = 70 with \(\sigma = 10\), then:
+- 68% of students scored between 60-80
+- 95% of students scored between 50-90
+
+---
+
+## 🔹 1.2.5 Correlation vs. Causation
+
+Many analysts mistakenly assume correlation means causation.
+
+### 📌 Correlation (Relationship Between Two Variables)
+
+Measures how two variables move together.
+
+- **Positive Correlation (↑X, ↑Y)** → More ads, more sales.
+- **Negative Correlation (↑X, ↓Y)** → More price, fewer sales.
+- **No Correlation** → Hair length vs. exam scores.
+
+#### 🔹 Formula (Pearson Correlation Coefficient, \(r\)):
+
+\[
+r = \frac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sqrt{\sum (x_i - \bar{x})^2 \sum (y_i - \bar{y})^2}}
+\]
+
+| Value of \(r\) | Interpretation             |
+| -------------- | -------------------------- |
+| 1.0            | Perfect Positive Correlation |
+| 0.5            | Moderate Positive Correlation|
+| 0              | No Correlation             |
+| -0.5           | Moderate Negative Correlation|
+| -1.0           | Perfect Negative Correlation |
+
+### 📌 Causation (One Variable Directly Affects Another)
+
+Just because two things are correlated doesn't mean one causes the other.
+
+#### 🔹 Example:
+Ice cream sales & shark attacks are positively correlated.  
+But ice cream doesn’t cause shark attacks—hot weather is the real cause!
+
+---
+
+## 🚀 Summary
+
+- ✅ **Basic Algebra & Probability** – Understand functions & chance.
+- ✅ **Descriptive Statistics** – Mean, Median, Variance, Standard Deviation.
+- ✅ **Inferential Statistics** – Hypothesis testing & confidence intervals.
+- ✅ **Data Distributions** – Recognizing normal distributions.
+- ✅ **Correlation vs. Causation** – Avoid false conclusions.
